@@ -26,3 +26,7 @@ kaggle competitions submit -c squares-in-squares -f submission.csv -m "merge"
 Minuii, bestbryant, chaydavs, pixelrahulnotfound, tiagocabo, AHFE0924, sosudo, oceanwang525-creator, DigitalEuan and
 **Sergio Fernández Rubio (GeiserX)** — *Squares in Squares: code, layouts and notes for the Kaggle competition*, 2026, https://github.com/GeiserX/squares-in-squares (layouts CC BY 4.0) —
 and through them Francisco Couzo's certificates, the Squares Project, David Ellsworth's and Erich Friedman's catalogues and public Kaggle notebooks. Any prize write-up must repeat these credits.
+
+## research/ (experiments, 2026-12-03 — no gains yet at session-scale compute)
+`soft.py` soft-overlap search (jax; modes free/c2/c4/mirror, disk→square homotopy) · `chain.py` force-chain kicks + LP polish · `cell.py` periodic band cell.
+Tested with no improvement: hole insert, drop+polish, L-extension, seam crossover, periodic band cell, Pythagorean grains, slanted stacks, 2×2 guillotine composition, force-chain kicks (n=150/300/550).
